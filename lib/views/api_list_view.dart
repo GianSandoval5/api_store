@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../cubits/cubits.dart';
 import '../widgets/widgets.dart';
+import '../widgets/animated_widgets.dart';
 import '../models/models.dart';
 import '../config/config.dart';
 
@@ -129,13 +130,19 @@ class _ApiListViewState extends State<ApiListView> {
                     onRefresh: () => context.read<ApiCubit>().fetchProducts(),
                     child: ListView.builder(
                       itemCount: state.products.length,
+                      physics: const BouncingScrollPhysics(),
                       itemBuilder: (context, index) {
                         final product = state.products[index];
-                        return ProductCard(
-                          product: product,
-                          onTap: () =>
-                              AppRouter.goToProductDetail(context, product.id),
-                          onSave: () => _showSaveDialog(context, product),
+                        return AnimatedFadeIn(
+                          delay: Duration(milliseconds: index * 100),
+                          child: ProductCard(
+                            product: product,
+                            onTap: () => AppRouter.goToProductDetail(
+                              context,
+                              product.id,
+                            ),
+                            onSave: () => _showSaveDialog(context, product),
+                          ),
                         );
                       },
                     ),
@@ -154,13 +161,17 @@ class _ApiListViewState extends State<ApiListView> {
 
                   return ListView.builder(
                     itemCount: state.products.length,
+                    physics: const BouncingScrollPhysics(),
                     itemBuilder: (context, index) {
                       final product = state.products[index];
-                      return ProductCard(
-                        product: product,
-                        onTap: () =>
-                            AppRouter.goToProductDetail(context, product.id),
-                        onSave: () => _showSaveDialog(context, product),
+                      return AnimatedFadeIn(
+                        delay: Duration(milliseconds: index * 80),
+                        child: ProductCard(
+                          product: product,
+                          onTap: () =>
+                              AppRouter.goToProductDetail(context, product.id),
+                          onSave: () => _showSaveDialog(context, product),
+                        ),
                       );
                     },
                   );
@@ -175,10 +186,10 @@ class _ApiListViewState extends State<ApiListView> {
           ),
         ],
       ),
-      floatingActionButton: FloatingActionButton(
+      floatingActionButton: PulsatingFAB(
         onPressed: () => AppRouter.goToCreateNew(context),
+        icon: Icons.add,
         tooltip: 'Agregar nuevo',
-        child: const Icon(Icons.add),
       ),
     );
   }
@@ -190,7 +201,7 @@ class _ApiListViewState extends State<ApiListView> {
         label: Text(label),
         selected: isSelected,
         onSelected: (_) => onTap(),
-        selectedColor: Theme.of(context).primaryColor.withValues(alpha:0.3),
+        selectedColor: Theme.of(context).primaryColor.withValues(alpha: 0.3),
         checkmarkColor: Theme.of(context).primaryColor,
       ),
     );

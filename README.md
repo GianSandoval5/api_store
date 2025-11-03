@@ -514,9 +514,30 @@ Splash → Lista API → Detalle Producto → Guardar
 - ✅ **Decisiones técnicas justificadas**
 - ✅ **Scripts de automatización** incluidos
 
-## Licencia
+## 📄 Licencia
 
-Este proyecto está bajo la Licencia MIT - ver el archivo `LICENSE` para detalles.
+Este proyecto está licenciado bajo la **Licencia MIT** - ver el archivo [LICENSE](LICENSE) para detalles completos.
+
+### Resumen de la Licencia MIT
+
+✅ **Uso comercial permitido**  
+✅ **Modificación permitida**  
+✅ **Distribución permitida**  
+✅ **Uso privado permitido**  
+
+⚠️ **Limitaciones**: La licencia y el aviso de copyright deben incluirse  
+⚠️ **Sin garantía**: El software se proporciona "tal como está"  
+
+### Copyright
+
+Copyright (c) 2025 GianSandoval5
+
+### Términos Clave
+
+- **Libertad total** para usar, modificar y distribuir
+- **Sin restricciones** para uso comercial o privado
+- **Responsabilidad**: Sin garantías ni responsabilidad por daños
+- **Atribución**: Mantener aviso de copyright y licencia
 
 ## 📞 Contacto y Soporte
 

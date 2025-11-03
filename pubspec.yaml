@@ -1,5 +1,10 @@
 name: api_store
-description: "A new Flutter project."
+description: "Una aplicación Flutter moderna que integra la API de FakeStore con almacenamiento local, diseñada con arquitectura limpia, BLoC para gestión de estado, y una interfaz atractiva con animaciones."
+author: GianSandoval5
+homepage: https://github.com/GianSandoval5/api_store
+repository: https://github.com/GianSandoval5/api_store
+license: MIT
+
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
