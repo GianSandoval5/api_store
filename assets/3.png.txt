@@ -1,0 +1,20 @@
+# Captura de Pantalla 3 - Agregar Nuevo Elemento
+
+Esta imagen debe mostrar:
+- Pantalla para crear/agregar un nuevo elemento guardado
+- AppBar con título "Agregar Nuevo" y botón de regreso
+- Formulario con campos de entrada modernos:
+  * Campo de nombre (requerido)
+  * Campo de descripción (opcional)
+  * Campos con bordes redondeados y efectos de focus
+- Botones de acción:
+  * Botón "Guardar" con estilo elevado y colores del tema
+  * Botón "Cancelar" con estilo outlined
+- Diseño centrado y espaciado
+- Validación de campos
+- Teclado virtual visible (si es posible)
+- Tema con colores impactantes aplicados
+- Animaciones de entrada de formulario
+
+Resolución recomendada: 1080x1920 (formato móvil)
+Formato: PNG

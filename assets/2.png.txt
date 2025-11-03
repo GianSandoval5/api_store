@@ -1,0 +1,19 @@
+# Captura de Pantalla 2 - Detalles del Producto
+
+Esta imagen debe mostrar:
+- Pantalla de detalles de un producto específico
+- AppBar con botón de regreso y título del producto
+- Imagen principal del producto (con efecto Hero)
+- Información detallada del producto:
+  * Título completo
+  * Categoría con chip decorativo
+  * Descripción completa
+  * Precio destacado con gradiente
+  * Rating detallado con número de reseñas
+- Botones de acción (Agregar a favoritos, etc.)
+- Diseño limpio con cards y sombras
+- Colores del tema aplicados (paleta moderna)
+- Animaciones y transiciones suaves
+
+Resolución recomendada: 1080x1920 (formato móvil)
+Formato: PNG

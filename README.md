@@ -1,5 +1,28 @@
 # API Store - Aplicación Flutter
 
+[![Flutter](https://img.shields.io/badge/Flutter-3.9.2+-02569B?style=flat&logo=flutter)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3.0+-0175C2?style=flat&logo=dart)](https://dart.dev)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## 📱 Capturas de Pantalla
+
+<div align="center">
+  <img src="assets/1.png" width="200" alt="Lista de Productos" />
+  <img src="assets/2.png" width="200" alt="Detalles del Producto" />
+  <img src="assets/3.png" width="200" alt="Agregar Nuevo Elemento" />
+  <img src="assets/4.png" width="200" alt="Elementos Guardados" />
+</div>
+
+<div align="center">
+  <sub>📱 Lista de Productos | 🔍 Detalles del Producto | ➕ Agregar Elemento | ⭐ Favoritos</sub>
+</div>
+
+### Vista Rápida de Funcionalidades
+- **🏪 Lista de Productos**: Explora el catálogo completo con búsqueda y filtros
+- **🔍 Detalles Completos**: Información detallada de cada producto con imágenes
+- **➕ Creación Fácil**: Agrega elementos personalizados con formularios intuitivos
+- **⭐ Gestión de Favoritos**: Administra tu colección personal de productos guardados
+
 ## Descripción
 
 API Store es una aplicación móvil desarrollada en Flutter que permite gestionar una lista de productos obtenidos desde la API pública de FakeStore. Los usuarios pueden navegar por productos, guardarlos con nombres personalizados, y administrar su colección personal.
@@ -471,6 +494,50 @@ flutter analyze
 5. Abrir Pull Request
 
 ## 📱 Demo y Screenshots
+
+### 🖼️ Galería de Pantallas
+
+#### 1️⃣ Pantalla Principal - Lista de Productos
+<img src="assets/1.png" width="300" alt="Lista de Productos" />
+
+**Características mostradas:**
+- 🎨 **Diseño Moderno**: Paleta de colores impactante (púrpura, coral, turquesa)
+- 🔍 **Búsqueda Inteligente**: Barra de búsqueda con filtros en tiempo real
+- 📋 **Cards Animadas**: Productos con animaciones de entrada escalonadas
+- ⭐ **Rating Visual**: Sistema de calificación con estrellas
+- 💰 **Precios Destacados**: Etiquetas de precio con gradientes
+- 🏷️ **Categorías**: Chips decorativos para clasificación
+- ➕ **FAB Pulsante**: Botón flotante con animación de pulso
+
+#### 2️⃣ Detalles del Producto
+<img src="assets/2.png" width="300" alt="Detalles del Producto" />
+
+**Características mostradas:**
+- 🖼️ **Imagen Hero**: Transición animada desde la lista
+- 📝 **Información Completa**: Título, descripción, precio y rating detallado
+- 🎯 **Botones de Acción**: Opciones para guardar y gestionar
+- 🎨 **Cards Elevadas**: Diseño con sombras y bordes redondeados
+- 📱 **Layout Responsivo**: Adaptado a diferentes tamaños de pantalla
+
+#### 3️⃣ Agregar Nuevo Elemento
+<img src="assets/3.png" width="300" alt="Agregar Nuevo Elemento" />
+
+**Características mostradas:**
+- 📝 **Formulario Moderno**: Campos con bordes redondeados y efectos de focus
+- ✅ **Validación Visual**: Feedback inmediato en campos requeridos
+- 🎯 **Botones Estilizados**: Diseño consistente con el tema de la app
+- 📱 **UX Optimizada**: Layout centrado y espaciado apropiado
+- 🎨 **Tema Coherente**: Colores y tipografía consistentes
+
+#### 4️⃣ Elementos Guardados/Favoritos
+<img src="assets/4.png" width="300" alt="Elementos Guardados" />
+
+**Características mostradas:**
+- 📚 **Lista Personalizada**: Elementos con nombres definidos por el usuario
+- 🗃️ **Gestión Completa**: Opciones para editar y eliminar
+- 📅 **Información Temporal**: Fechas de creación y modificación
+- 🎭 **Estados Vacíos**: Mensajes informativos cuando no hay elementos
+- 🔄 **Animaciones**: Transiciones suaves entre estados
 
 ### Funcionalidades Principales
 - **Lista de Productos**: Navegación fluida con búsqueda en tiempo real

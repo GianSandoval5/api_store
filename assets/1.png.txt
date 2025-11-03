@@ -1,0 +1,20 @@
+# Captura de Pantalla 1 - Lista de Productos (Pantalla Principal)
+
+Esta imagen debe mostrar:
+- La pantalla principal de la aplicación con la lista de productos
+- AppBar con título "Productos" y botón de favoritos
+- Barra de búsqueda en la parte superior
+- Lista de productos con tarjetas animadas mostrando:
+  * Imagen del producto
+  * Título del producto
+  * Categoría
+  * Descripción breve
+  * Precio con estilo moderno
+  * Rating con estrellas
+  * Botón de favorito
+- FloatingActionButton pulsante para agregar nuevo elemento
+- Tema con colores impactantes (púrpura, coral, turquesa)
+- Animaciones de entrada de elementos
+
+Resolución recomendada: 1080x1920 (formato móvil)
+Formato: PNG

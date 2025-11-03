@@ -1,0 +1,20 @@
+# Captura de Pantalla 4 - Elementos Guardados/Favoritos
+
+Esta imagen debe mostrar:
+- Pantalla de elementos guardados como favoritos
+- AppBar con título "Elementos Guardados" y botón de regreso
+- Lista de elementos favoritos con:
+  * Tarjetas con información personalizada
+  * Nombre del elemento (personalizado por el usuario)
+  * Descripción si está disponible
+  * Fecha de creación
+  * Botones de acción (Editar, Eliminar)
+- Estado vacío si no hay elementos (con mensaje e icono)
+- FloatingActionButton para agregar nuevo elemento
+- Diseño consistente con el resto de la app
+- Animaciones de lista y transiciones
+- Tema con paleta de colores moderna aplicada
+- Posibilidad de swipe para acciones rápidas
+
+Resolución recomendada: 1080x1920 (formato móvil)
+Formato: PNG
